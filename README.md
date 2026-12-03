@@ -2,7 +2,7 @@
  
 Projeto de machine learning aplicada à geofísica: denoising 3D de uma imagem sísmica **RTM** (migração reversa no tempo) no domínio do ângulo, usando uma **3D U-Net** treinada com dados sintéticos.
  
-> Notebook principal: `PROJETO.ipynb`
+> Notebook principal: `PROJETO_FINAL.ipynb`
  
 ## Sumário
  
