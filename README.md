@@ -16,7 +16,6 @@ Projeto de machine learning aplicada à geofísica: denoising 3D de uma imagem s
 - [Descrição do código](#descrição-do-código)
 - [Resultados](#resultados)
 - [Limitações](#limitações)
-- [Próximos passos](#próximos-passos)
  
 ## Visão geral
  
